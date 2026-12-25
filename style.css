@@ -31,3 +31,5 @@ textarea,input[type=search]{font:inherit;color:inherit;background:var(--card);bo
 .card{width:100%;min-height:120px;text-align:center;font-size:1.1rem;background:var(--a);border-radius:20px;display:grid;place-items:center}.map{overflow-x:auto;background:#fff;border-radius:16px;padding:10px;margin-top:8px}.map svg{max-width:100%;height:auto}
 @media(max-width:560px){.bar{gap:10px;font-size:.86rem}.bar nav{gap:11px}#app{padding:8px 12px 50px}.les{padding:14px 16px 16px;border-radius:20px}.duet{padding:14px 16px 16px}h1,.les h2{font-size:1.35rem}}
 @media(max-width:460px){.bar>span{max-width:26px;text-overflow:clip}.bar nav{gap:10px}.bar{gap:8px;font-size:.82rem}.bar button{padding:6px 0;font-size:.82rem}}
+.back{display:grid;gap:16px}@media(min-width:760px){.back{grid-template-columns:1fr 1fr;align-items:start}}
+.half>*,.picks>*{min-width:0}@media(max-width:460px){.list a{gap:8px}}
