@@ -33,3 +33,4 @@ textarea,input[type=search]{font:inherit;color:inherit;background:var(--card);bo
 @media(max-width:460px){.bar>span{max-width:26px;text-overflow:clip}.bar nav{gap:10px}.bar{gap:8px;font-size:.82rem}.bar button{padding:6px 0;font-size:.82rem}}
 .back{display:grid;gap:16px}@media(min-width:760px){.back{grid-template-columns:1fr 1fr;align-items:start}}
 .half>*,.picks>*{min-width:0}@media(max-width:460px){.list a{gap:8px}}
+html,body{overflow-x:clip}
