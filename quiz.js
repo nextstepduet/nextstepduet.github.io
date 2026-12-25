@@ -1,5 +1,5 @@
 // Shared by both sites: the soft colours of the day, the questions, and the way into Duet. Nothing here is sent anywhere.
-const mk=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k.flat().filter(x=>x||x===0));return e},bt=(t,f,c='')=>mk('button',{type:'button',textContent:t,className:c,onclick:f}),A=document.getElementById('app');
+const mk=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k.flat().filter(x=>x||x===0));return e},bt=(t,f,c='')=>mk('button',{type:'button',textContent:t,className:(c+(/Duet/.test(t)?' dl':'')).trim(),onclick:f}),A=document.getElementById('app');
 let M={};try{M=JSON.parse(localStorage.getItem('daily')||'{}')}catch{}M.kept??=[];M.off??=[];M.done??={};M.learned??=[];
 const save=()=>{try{localStorage.setItem('daily',JSON.stringify(M))}catch{}},night=()=>document.documentElement.toggleAttribute('data-night',!!M.night);
 document.documentElement.dataset.pal=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5)%7;night();
@@ -9,8 +9,8 @@ const moon=()=>{const b=bt(M.night?'Light':'Night',()=>{M.night=!M.night;save();
 const nook=()=>(typeof NOOK==='string'&&NOOK)||M.nook||'',duetURL=()=>'https://claude.ai/duet'+(/^chan_\w{10,40}$/.test(nook())?'/'+nook():''),pass=u=>M.nook?u+'#nook='+M.nook:u;
 const copyNow=t=>{const a=mk('textarea',{value:t,readOnly:true,style:'position:fixed;top:0;opacity:0;font-size:16px'}),f=document.activeElement;document.body.append(a);a.select();a.setSelectionRange(0,t.length);let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();f?.focus?.({preventScroll:true});if(!ok&&navigator.clipboard){navigator.clipboard.writeText(t).catch(()=>{});ok=true}return ok};
 // One tap does two things: copies the words and opens Duet. There: paste, send.
-const PRE='From my page: ',openDuet=()=>open(duetURL(),'_blank','noopener'),toDuet=(t,s)=>{const ok=copyNow(PRE+t);openDuet();s.replaceChildren(ok?'Copied. In Duet: paste, then send. ':'Say it in your own words there. ',mk('a',{href:duetURL(),target:'_blank',rel:'noopener noreferrer',textContent:'Open Duet again'}))};
-const pill=()=>mk('a',{className:'pill',href:duetURL(),target:'_blank',rel:'noopener noreferrer',textContent:'Open Duet'});
+const PRE='From my page: ',openDuet=()=>open(duetURL(),'_blank','noopener'),toDuet=(t,s)=>{const ok=copyNow(PRE+t);openDuet();s.replaceChildren(ok?'Copied. In Duet: paste, then send. ':'Say it in your own words there. ',mk('a',{href:duetURL(),target:'_blank',rel:'noopener noreferrer',className:'dl',textContent:'Open Duet again'}))};
+const pill=()=>mk('a',{className:'pill dl',href:duetURL(),target:'_blank',rel:'noopener noreferrer',textContent:'Open Duet'});
 // The ready-made words are in plain sight, so they also show how to ask.
 function say(title,t,word='Copy and open Duet'){const s=status(),w=mk('span',{className:'note',textContent:'Then paste and send.'}),c=bt('Copy only',()=>{s.textContent=copyNow(PRE+t)?'Copied.':'';w.remove()},'plain');return mk('div',{className:'todo'},mk('p',{className:'tt',textContent:title}),mk('blockquote',{textContent:t}),mk('div',{className:'row'},bt(word,()=>{w.remove();toDuet(t,s)},'main big'),c,w,s))}
 // Short made-up examples of a good exchange. They show the move, not a real chat.
@@ -23,7 +23,7 @@ const DEMOS=[
 {n:'Test tomorrow',l:[['me','Quiz me on moles. Mixed, one at a time. No answers until I try.'],['duet','First one: 18 g of water. How many moles?'],['me','1'],['duet','Yes. Next, same idea turned around: 2 moles of water, how many grams?']],t:'Quiz me on what I learned this week: five short questions, mixed, one at a time. Wait for my answer each time, and come back to the ones I miss.'},
 {n:'Not in the mood for school',l:[['me','Tell me something strange about cats. No lesson.'],['duet','Cats probably cannot taste sugar. So why do some of them still steal ice cream? What is your guess?']],t:'Tell me one strange true thing about cats or the brain. Two sentences. Then let me guess why.'},
 ];
-function demo(d){return mk('article',{className:'demo'},mk('p',{className:'k',textContent:'How it can go: '+d.n.toLowerCase()}),d.l.map(([w,x])=>mk('p',{className:'bub '+w},mk('b',{textContent:w==='me'?'You':'Duet'}),x)),say('Try it yourself',d.t))}
+function demo(d){return mk('article',{className:'demo'},mk('p',{className:'k',textContent:'How it can go: '+d.n.toLowerCase()}),d.l.map(([w,x])=>mk('p',{className:'bub '+w},mk('b',{className:w==='me'?'':'dl',textContent:w==='me'?'You':'Duet'}),x)),say('Try it yourself',d.t))}
 const status=()=>mk('span',{className:'note',role:'status'});
 function quiz(l,id,onend){const box=mk('div');let i=M.done[id]?l.q.length:0,missed=[];
  function show(){if(i>=l.q.length)return end();ask(l.q[i],`Question ${i+1} of ${l.q.length}`,()=>{i++;show();box.querySelector('button')?.focus({preventScroll:true})},i<l.q.length-1?'Next question':'Finish')}
