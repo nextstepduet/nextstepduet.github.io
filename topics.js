@@ -153,6 +153,7 @@ const TOPICS=[
 ["b-light-reactions","🔆","Light reactions and pigments","Biology 12",0,0,"https://nextstepduet.github.io/bio/?to=learn/light-reactions"],
 ["b-calvin-cycle","🎡","The Calvin cycle","Biology 12",0,0,"https://nextstepduet.github.io/bio/?to=learn/calvin-cycle"],
 ["b-c4-cam","🌵","C4 and CAM plants","Biology 12",0,0,"https://nextstepduet.github.io/bio/?to=learn/c4-cam"],
+["b-dna-evidence","🔎","How we know genes are DNA","Biology 12",1,0,"https://nextstepduet.github.io/bio/?to=learn/dna-evidence"],
 ["b-dna-structure","🧬","DNA structure","Biology 12",1,0,"https://nextstepduet.github.io/bio/?to=learn/dna-structure"],
 ["b-dna-replication","🪞","DNA replication","Biology 12",1,0,"https://nextstepduet.github.io/bio/?to=learn/dna-replication"],
 ["b-transcription","📝","Transcription: DNA to RNA","Biology 12",1,0,"https://nextstepduet.github.io/bio/?to=learn/transcription"],
