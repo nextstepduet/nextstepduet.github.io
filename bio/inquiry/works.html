@@ -1,0 +1,17 @@
+<!doctype html><html lang="en" data-subject="biology"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>What works for me</title><link rel="stylesheet" href="core/subjects.css"><link rel="stylesheet" href="core/style.css">
+<script>try{var t=JSON.parse(localStorage.bio1||'{}').set;if(t&&t.theme)document.documentElement.dataset.theme=t.theme}catch(e){}</script><script src="../nav.js"></script><script>document.documentElement.classList.toggle("dk",SITE.night())</script></head><body><main><noscript>This page needs JavaScript. Nothing is sent anywhere.</noscript></main>
+<script src="core/draw.js"></script><script src="core/play.js"></script><script src="core/works.js"></script>
+<script>(()=>{const{$,rich,works:W}=INQ,main=document.querySelector('main');
+const paint=(title,pic,say,...rest)=>{const box=$('div',{class:'pic'}),p=$('p',{class:'say',tabindex:-1,html:rich(say)});main.replaceChildren($('div',{class:'top'},$('h1',{class:'step'},title),$('a',{class:'btn quiet',href:'index.html',style:'margin-left:auto'},'Back')),box,p,...rest);INQ.draw(box,pic);p.focus({preventScroll:true})};
+const btn=(t,f,c='go')=>$('button',{class:c,onclick:f},t),row=(...k)=>$('div',{class:'row'},...k);
+const T='What works for me';
+function home(){
+ if(!W.on())return paint(T,{kind:'plain',emoji:'🔁',alt:'Two arrows in a circle'},'Practise again today, or in two days? Test it on **yourself**. Your answers stay in this browser.',row(btn('Try it',()=>{W.set(1);home()})));
+ const d=W.due();if(d.length)return ask(d[0]);
+ const r=W.result(),off=row(btn('Turn off',()=>{W.set(0);home()},'quiet'),btn('Delete my answers',()=>{W.wipe();home()},'quiet'));
+ if(r.say==='wait')return paint(T,{kind:'plain',emoji:'🌱',alt:'A seedling'},W.pairs().length?`Too early to tell. **${r.have}** of ${r.need} pairs are ready. Nothing to do today.`:'Too early to tell. Finish a case, then come back.',off);
+ const bars={kind:'bars',top:r.n,title:`remembered a week later, out of ${r.n}`,items:[{label:'same day',v:r.soon,show:r.soon,c:'blue'},{label:'two days',v:r.later,show:r.later,c:'pink'}],alt:`Same day ${r.soon} of ${r.n}. Two days later ${r.later} of ${r.n}.`};
+ paint(T,bars,{later:'You remembered more when you waited **two days**. True for these questions, so far.',soon:'You remembered more when you practised again the **same day**. True for these questions, so far.',same:'No clear difference for you. Use the way you like.',unsure:'Still can’t tell. A gap this small can be luck.'}[r.say],off)}
+function ask(i){const mix=i.choices.map((c,n)=>[(n*7+i.a*3+i.b+i.stage)%i.choices.length,c]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+ paint('From memory',{kind:'plain',emoji:i.stage===2?'🌳':'🌱',alt:''},i.q,$('div',{class:'pick'},...mix.map((c,n)=>$('button',{'data-pick':n,onclick:()=>{const ok=c===i.answer;W.answer(i.a,i.b,ok);paint('From memory',{kind:'plain',emoji:ok?'🌿':'🍃',alt:''},i.q,$('p',{class:'reply'+(ok?'':' no'),role:'status',html:rich(ok?'Yes. **'+i.answer+'**':'It is **'+i.answer+'**')}),row($('button',{class:'go','data-go':'next',onclick:home},'Next')))}},c))))}
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;if(+e.key)main.querySelector(`[data-pick="${e.key-1}"]`)?.click();else if(e.key==='ArrowRight')main.querySelector('[data-go]')?.click()});home()})()</script></body></html>

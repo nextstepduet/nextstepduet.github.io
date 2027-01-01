@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quick refresher</title>
+<style>
+body{margin:0}
+.page{min-height:100vh;box-sizing:border-box;background:var(--bg);padding:16px 16px 96px}
+.wrap{max-width:560px;margin:0 auto;font-size:1.05rem}
+.page h1{font-size:1.6rem;margin:8px 0;color:var(--accent)}
+.page h2{font-size:1.1rem;margin:28px 0 8px}
+.page svg.rc-pic{display:block;width:100%;height:auto;margin:12px 0;background:var(--tint);border-radius:20px;padding:12px;box-sizing:border-box}
+.page p{margin:10px 0}
+.eg{border-left:5px solid var(--fill);padding:4px 0 4px 14px}
+.q{border:1px solid var(--edge);border-radius:18px;padding:12px 14px;margin:12px 0}
+.q p{margin:0 0 8px}
+.page .q button{display:block;width:100%;text-align:left;margin:6px 0;border-radius:14px}
+.page .q button.yes{background:var(--fill);color:var(--on)}
+.page .q button.no{text-decoration:line-through;opacity:.65}
+.back{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--edge);padding:10px 16px;display:flex;justify-content:center}
+.page ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.page li a{display:inline-block;padding:8px 14px;border:1px solid var(--edge);border-radius:99px;color:inherit;text-decoration:none}
+.src{font-size:.85rem;color:var(--soft);margin-top:28px}.src a{color:inherit}
+</style>
+<script src="../nav.js"></script></head>
+<body>
+<main class="rc-box page" id="page"><div class="wrap" id="wrap"></div></main>
+<script src="recap.data.js"></script>
+<script src="recap.js"></script>
+<script>
+(() => {
+const { el, btn, items, data, store } = Recap, page = document.getElementById('page'), wrap = document.getElementById('wrap');
+const back = store('sessionStorage', 'recap.back');
+/* only ever return to this same site */
+const safe = u => { try { const x = new URL(u, location.href); return x.protocol === location.protocol && x.host === location.host ? x.href : null; } catch { return null; } };
+const home = back && safe(back.url);
+function goBack() {
+  if (!home) return history.back();
+  store('sessionStorage', 'recap.back', { ...back, go: true });
+  location.href = home;
+}
+function question(q, n) {
+  const said = el('p', { role: 'status' });
+  const all = q.choices.map((c, i) => btn(c, () => {
+    all[q.answer].className = 'yes';
+    if (i !== q.answer) all[i].className = 'no';
+    said.textContent = (i === q.answer ? 'Yes. ' : 'Not this one. ') + q.why;
+  }));
+  return el('div', { class: 'q' }, el('p', {}, el('b', {}, `${n}. `), q.q), all, said);
+}
+function show() {
+  const it = items[new URLSearchParams(location.search).get('id')];
+  Recap.paint(page, it ? it.subject : 'biology');
+  document.documentElement.style.background = page.style.getPropertyValue('--bg');
+  if (!it) {
+    const off = Recap.off();
+    wrap.replaceChildren(el('h1', {}, '✨ Refreshers'), el('ul', {}, data.items.map(x => el('li', {}, el('a', { href: '?id=' + x.id }, `${x.icon} ${x.name}${off.has(x.id) ? ' ✓' : ''}`)))));
+    return;
+  }
+  document.title = it.name + ' · Quick refresher';
+  const [course, url] = data.courses[it.course];
+  const isOff = () => Recap.off().has(it.id);
+  const toggle = btn('', () => { Recap.setOff(it.id, !isOff()); label(); });
+  const label = () => { toggle.textContent = isOff() ? 'Underline it again' : 'I’ve got this'; };
+  label();
+  wrap.replaceChildren(
+    el('h1', {}, el('span', { 'aria-hidden': 'true' }, it.icon + ' '), it.name),
+    Recap.picture(it),
+    ...it.three.map(s => el('p', {}, s)),
+    el('p', { class: 'eg' }, el('b', {}, 'For example: '), it.example),
+    el('h2', {}, 'Try two'),
+    ...it.questions.map((q, i) => question(q, i + 1)),
+    toggle,
+    el('p', { class: 'src' }, url ? el('a', { href: url }, course) : course, url ? `: ${it.outline}. ` : '. ', 'Checked against ',
+      it.sources.map((s, i) => [i ? ', ' : '', el('a', { href: s }, new URL(s).hostname.replace('www.', ''))]).flat(), '.'),
+    el('div', { class: 'back' }, btn(home ? '← Back to where you were' : '← Back', goBack, 'rc-go')));
+}
+show();
+})();
+</script>
+</body>
+</html>

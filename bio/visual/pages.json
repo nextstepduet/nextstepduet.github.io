@@ -1,0 +1,53 @@
+[
+ {
+  "id": "zoom",
+  "icon": "✋",
+  "title": "From your hand to your DNA",
+  "line": "One dive, a hundred million times closer",
+  "data": [
+   "bases",
+   "nucleosome",
+   "fibre"
+  ]
+ },
+ {
+  "id": "enzyme",
+  "icon": "🧩",
+  "title": "The hug that runs your body",
+  "line": "You are the sugar",
+  "data": [
+   "gk",
+   "glucose",
+   "adp",
+   "phos"
+  ]
+ },
+ {
+  "id": "replication",
+  "icon": "🧬",
+  "title": "Copy yourself",
+  "line": "You are the copying machine",
+  "data": [
+   "bases",
+   "pol",
+   "helicase"
+  ]
+ },
+ {
+  "id": "example",
+  "icon": "🩸",
+  "title": "Take blood apart",
+  "line": "Made from data alone",
+  "data": [
+   "hbA",
+   "hbB",
+   "hbC",
+   "hbD",
+   "hemA",
+   "hemB",
+   "hemC",
+   "hemD"
+  ],
+  "hide": true
+ }
+]

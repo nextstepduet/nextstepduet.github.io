@@ -1,0 +1,1 @@
+VIS.mol("glucose",{"n":12,"shapes":1,"note":"glucose as it sits in 3FGU","pos":"BADs/0wA3P/H/xcA0//x/9j/FAAUAMP/CQBIAI3/RQAAACoAcAAdAFgAEADD/4YAnP+x/y0Avv/F/6X/NgAxAPn/2/96AKL/","cls":"EBAQEBAQEhISEhIS"})

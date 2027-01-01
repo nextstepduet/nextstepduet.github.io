@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="bio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A few minutes</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="subjects.css"><link rel="stylesheet" href="quick/quick.css"><link rel="stylesheet" href="look.css">
+<style>body{margin:0;background:var(--bg)}html[data-mood=focus] .qk{--page:var(--bg)}.qk.home{background:none}body{--n1:var(--hue);--n2:var(--btn);--n3:var(--onbtn);--n4:var(--fill);--n5:var(--line);--n6:var(--bg)}html:not([data-subject]) .qk.qk{--accent:var(--n1);--button:var(--n2);--on-button:var(--n3);--accent-soft:var(--n4);--accent-line:var(--n5);--page:var(--n6)}@media(max-width:1110px){.bar.site{padding-left:14px!important;padding-right:14px!important;box-sizing:border-box}}body{padding-bottom:0!important}</style>
+<script>window.BIO={data:{},mol:{}}</script>
+<script src="nav.js"></script>
+</head>
+<body>
+<main id="quick"><p style="font:18px system-ui;padding:20px">Opening…</p></main>
+<noscript>This page needs JavaScript. Nothing is sent anywhere.</noscript>
+<script src="../progress.js"></script>
+<script src="data/index.js"></script>
+<script src="see.js"></script>
+<script src="quick/core.js"></script>
+<script src="quick/store.js"></script>
+<script src="quick/ui.js"></script>
+<script src="quick/packs.js"></script>
+<script src="quick/pics.js"></script>
+<script>
+/* Which questions, from the address: s=bio or all · course · school=1 · ch=ch01 · l=enzymes,water · min=2|5|10 · view=cards|slides|test|practice|exam · size · clock=1 */
+(async()=>{
+const Q=new URLSearchParams(location.search),IX=BIO.data.index,get=k=>Q.get(k)||'',el=document.getElementById('quick');
+try{await window.PROGRESS?.ready}catch{}
+const C=IX.courses.find(c=>c.id===get('course'))||IX.courses[0],tier=l=>C.tiers[l]||C.tier||IX.lessons[l].t,ids=new Set(C.units.flatMap(u=>u.chapters.flatMap(c=>get('ch')&&c.id!==get('ch')?[]:c.lessons)));
+const want=get('l')?new Set(get('l').split(',')):null,school=get('school'),ok=id=>ids.has(id)&&(!school||tier(id)==='school'),fit=q=>!school||(q.tier||'school')==='school';
+const pick=QUICK_PACKS.map(p=>({...p,order:p.order.filter(ok),test:p.test.filter(fit)})).filter(p=>p.order.length);
+if(get('s')==='all'&&window.PROGRESS){const add=f=>new Promise((y,n)=>{const e=document.createElement('script');e.src=f;e.onload=y;e.onerror=n;document.head.append(e)});try{await Promise.all([add('../bank.js'),add('../topics.js')]);pick.push(...Quick.fromBank(BANK,TOPICS))}catch{}}
+const D=Quick.deck(pick,QUICK_PICS),store=window.PROGRESS?Quick.store.both(D,{topic:id=>D.by[id]?.ch==='bank'||!IX.lessons[id]?id:'b-'+id}):Quick.store.bio();
+document.documentElement.dataset.subject=get('s')==='all'?'general':'biology';if(get('s')==='all')delete document.documentElement.dataset.subject;
+const home=()=>{location.href=get('from')==='day'?SITE.url('day'):get('s')==='all'?SITE.url('lib'):'index.html'};
+const lessons=want?[...want]:null,view=get('view')||(get('min')?'quick':'home');
+window.quick=Quick.mount(el,{deck:D,store,view,minutes:+get('min')||5,lesson:want&&want.size===1?[...want][0]:undefined,lessons,size:+get('size')||0,clock:!!get('clock'),subject:get('s')==='all'?'general':'biology',onHome:view==='home'?null:home,mood:m=>SITE.mood(m)});
+if(view==='home')el.prepend(SITE.bar('practice','Practice',SITE.duet()));
+})();
+</script>
+</body>
+</html>

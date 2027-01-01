@@ -1,0 +1,621 @@
+{
+ "sims": [
+  {
+   "id": "osmosis",
+   "title": "Osmosis: where does water go?",
+   "icon": "💧",
+   "line": "Change the salt outside a cell. Watch it swell, shrink or burst.",
+   "concept": [
+    "diffusion-osmosis",
+    "water-potential",
+    "membrane"
+   ],
+   "views": [
+    "Whole",
+    "Cell",
+    "Membrane"
+   ],
+   "change": [
+    "Dissolved stuff outside",
+    "Kind of cell",
+    "What is dissolved"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Make the red cell shrink to about 80% of its size.",
+     "concept": "diffusion-osmosis",
+     "mistakes": [
+      "wrong-direction",
+      "too-little",
+      "too-much"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "This plant has wilted. Get the push on its walls above 0.5 MPa.",
+     "concept": "water-potential",
+     "mistakes": [
+      "still-limp",
+      "too-little"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Keep the outside at 300, the same as inside. Make the red cell burst anyway.",
+     "concept": "membrane",
+     "mistakes": [
+      "changed-amount",
+      "wrong-solute"
+     ]
+    }
+   ],
+   "file": "osmosis/index.html"
+  },
+  {
+   "id": "enzymes",
+   "title": "Enzymes: speed and blockers",
+   "icon": "🔑",
+   "line": "Change food, heat and blockers at the same time. Find what limits the speed.",
+   "concept": [
+    "enzyme-control",
+    "enzymes"
+   ],
+   "views": [
+    "Tube",
+    "Many enzymes",
+    "One pocket",
+    "Real 3D"
+   ],
+   "change": [
+    "Substrate (the food)",
+    "Temperature",
+    "Blocker (inhibitor)",
+    "Amount of blocker"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "A competitive blocker is in the tube. Get the speed to 80 or more, and stay at 37 °C.",
+     "concept": "enzyme-control",
+     "mistakes": [
+      "changed-temperature",
+      "too-little-substrate"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "This tube is in the fridge at 5 °C. Find the temperature where the enzyme is fastest.",
+     "concept": "enzymes",
+     "mistakes": [
+      "too-cold",
+      "too-hot"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Set the substrate to 40. Now add a blocker that still keeps the speed under 40.",
+     "concept": "enzyme-control",
+     "mistakes": [
+      "too-little-substrate",
+      "no-blocker",
+      "wrong-blocker",
+      "too-little-blocker"
+     ]
+    }
+   ],
+   "file": "enzymes/index.html"
+  },
+  {
+   "id": "replication",
+   "title": "The replication fork",
+   "icon": "🧬",
+   "line": "Open the fork, follow both new strands, and switch helpers off to see what breaks.",
+   "concept": [
+    "dna-replication",
+    "dna-structure"
+   ],
+   "views": [
+    "Whole",
+    "Fork",
+    "Bases",
+    "Real 3D"
+   ],
+   "change": [
+    "Helper switched off",
+    "Length of each short piece"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Make the lagging strand come out in exactly 6 short pieces.",
+     "concept": "dna-replication",
+     "mistakes": [
+      "too-many",
+      "too-few"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Make the new lagging strand come out with gaps that are never closed.",
+     "concept": "dna-replication",
+     "mistakes": [
+      "all-working",
+      "nothing-made"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Stop the copying completely: keep the two old strands zipped shut.",
+     "concept": "dna-structure",
+     "mistakes": [
+      "fork-still-opens",
+      "wrong-helper"
+     ]
+    }
+   ],
+   "file": "replication/index.html"
+  },
+  {
+   "id": "protein",
+   "title": "From gene to protein",
+   "icon": "🔤",
+   "line": "Change one base and watch what the protein does: nothing, one swap, or everything.",
+   "concept": [
+    "transcription",
+    "translation",
+    "mutations"
+   ],
+   "views": [
+    "Gene",
+    "RNA copy",
+    "Ribosome"
+   ],
+   "change": [
+    "Which base (1 to 33)",
+    "What you do",
+    "The new base"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Change one base so that the protein stays exactly the same.",
+     "concept": "mutations",
+     "mistakes": [
+      "wrong-action",
+      "no-change",
+      "protein-changed"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Make the protein stop early, so fewer than 6 amino acids are made.",
+     "concept": "translation",
+     "mistakes": [
+      "still-long",
+      "close-but-shifted"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Shift the frame: make every amino acid from the fourth one onwards wrong.",
+     "concept": "mutations",
+     "mistakes": [
+      "wrong-action",
+      "too-early",
+      "too-late"
+     ]
+    }
+   ],
+   "file": "protein/index.html"
+  },
+  {
+   "id": "impulse",
+   "title": "The nerve impulse",
+   "icon": "⚡",
+   "line": "Poke a nerve. Find the level where it fires, and see why a bigger poke is not a bigger impulse.",
+   "concept": [
+    "neuron-signal",
+    "membrane"
+   ],
+   "views": [
+    "Whole cell",
+    "Gates",
+    "Pump"
+   ],
+   "change": [
+    "How hard you poke",
+    "Na⁺ gates blocked",
+    "K⁺ gates blocked"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Find the smallest poke that makes it fire at all.",
+     "concept": "neuron-signal",
+     "mistakes": [
+      "too-weak",
+      "too-strong"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Fire at more than 60 impulses a second, with no gates blocked.",
+     "concept": "neuron-signal",
+     "mistakes": [
+      "too-weak",
+      "gates-blocked"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "A dentist numbs your gum. Stop a full-strength poke from firing at all.",
+     "concept": "membrane",
+     "mistakes": [
+      "not-enough-block",
+      "turned-poke-down"
+     ]
+    }
+   ],
+   "file": "impulse/index.html"
+  },
+  {
+   "id": "synapse",
+   "title": "The synapse and drugs",
+   "icon": "🔌",
+   "line": "Send impulses across a gap, then add a drug and see where it works.",
+   "concept": [
+    "synapse",
+    "neuron-signal"
+   ],
+   "views": [
+    "Two cells",
+    "The gap",
+    "Receptor",
+    "Real 3D"
+   ],
+   "change": [
+    "Impulses arriving",
+    "Drug",
+    "How much drug"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Make the synapse go completely silent while impulses keep arriving at 60 a second.",
+     "concept": "synapse",
+     "mistakes": [
+      "turned-input-down",
+      "still-firing"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "With only 20 impulses a second arriving, still get the next cell to fire.",
+     "concept": "synapse",
+     "mistakes": [
+      "no-drug",
+      "wrong-drug"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Show that calcium is needed: stop the packets being let go at all.",
+     "concept": "neuron-signal",
+     "mistakes": [
+      "wrong-drug",
+      "too-little-drug"
+     ]
+    }
+   ],
+   "file": "synapse/index.html"
+  },
+  {
+   "id": "heart",
+   "title": "One heartbeat",
+   "icon": "❤️",
+   "line": "Change the rate and the squeeze. Watch the valves, the pressures and how much blood goes out.",
+   "concept": [
+    "heart",
+    "blood-vessels"
+   ],
+   "views": [
+    "Whole",
+    "Heart",
+    "Valve"
+   ],
+   "change": [
+    "Heart rate",
+    "How hard it squeezes",
+    "The valve out of the heart"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Get the output above 8 L a minute, with the rate no higher than 120.",
+     "concept": "heart",
+     "mistakes": [
+      "too-fast",
+      "too-little"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Stop the beat at the moment the valve out of the heart opens.",
+     "concept": "heart",
+     "mistakes": [
+      "too-early",
+      "too-late"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "This valve leaks. Get the output back above 5.5 L a minute without going over 100 beats.",
+     "concept": "blood-vessels",
+     "mistakes": [
+      "too-little",
+      "too-fast"
+     ]
+    }
+   ],
+   "file": "heart/index.html"
+  },
+  {
+   "id": "oxygen",
+   "title": "Oxygen: lungs to muscle",
+   "icon": "🫁",
+   "line": "Climb a mountain, breathe harder, work harder. See how much oxygen the blood gives up.",
+   "concept": [
+    "gas-exchange",
+    "blood-vessels"
+   ],
+   "views": [
+    "Whole",
+    "Air sac",
+    "Real 3D"
+   ],
+   "change": [
+    "Height above the sea",
+    "How much you breathe",
+    "What the muscle is doing"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "You are at 5000 m. Get the carriers back to 90% full or more.",
+     "concept": "gas-exchange",
+     "mistakes": [
+      "too-little",
+      "came-down"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Hand over more than 50% of the load to the muscle, at sea level.",
+     "concept": "gas-exchange",
+     "mistakes": [
+      "still-resting",
+      "too-little",
+      "went-up"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Make the carriers less than 70% full in the lungs.",
+     "concept": "gas-exchange",
+     "mistakes": [
+      "too-full",
+      "nearly"
+     ]
+    }
+   ],
+   "file": "oxygen/index.html"
+  },
+  {
+   "id": "nephron",
+   "title": "The kidney and water",
+   "icon": "🫘",
+   "line": "Drink, take a water pill, raise your blood sugar. Watch the urine change.",
+   "concept": [
+    "kidney",
+    "water-balance"
+   ],
+   "views": [
+    "Whole",
+    "One nephron",
+    "Tube wall"
+   ],
+   "change": [
+    "Water drunk today",
+    "Blood sugar",
+    "Medicine"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Make very dilute urine: under 200 mOsm/kg, without medicine.",
+     "concept": "water-balance",
+     "mistakes": [
+      "used-medicine",
+      "too-strong"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Get sugar to show up in the urine.",
+     "concept": "kidney",
+     "mistakes": [
+      "too-low",
+      "nearly"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Pass more than 8 L of urine a day without drinking more than 2 L.",
+     "concept": "water-balance",
+     "mistakes": [
+      "drank-more",
+      "not-enough"
+     ]
+    }
+   ],
+   "file": "nephron/index.html"
+  },
+  {
+   "id": "sugar",
+   "title": "Blood sugar: up, down, steady",
+   "icon": "🍞",
+   "line": "Eat a meal, then watch insulin and glucagon pull sugar back.",
+   "concept": [
+    "blood-sugar",
+    "homeostasis",
+    "hormones"
+   ],
+   "views": [
+    "Body",
+    "Pancreas cells",
+    "Muscle gate"
+   ],
+   "change": [
+    "Carbohydrate in the meal",
+    "Insulin-making cells working",
+    "How well cells listen to insulin",
+    "Extra insulin given"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "No insulin-making cells (type 1 diabetes). Get sugar into the green band by hour 3, never below 3.9.",
+     "concept": "blood-sugar",
+     "mistakes": [
+      "too-high",
+      "too-low",
+      "no-meal"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "These cells listen poorly (40%). Keep the highest sugar under 9, with a meal of at least 20 g.",
+     "concept": "hormones",
+     "mistakes": [
+      "too-high",
+      "no-meal",
+      "changed-cells"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Move the time to the moment when insulin is highest.",
+     "concept": "homeostasis",
+     "mistakes": [
+      "too-early",
+      "too-late"
+     ]
+    }
+   ],
+   "file": "sugar/index.html"
+  },
+  {
+   "id": "immune",
+   "title": "Meeting a germ twice",
+   "icon": "🛡️",
+   "line": "Catch a germ, then meet it again. See why the second time is hardly noticed.",
+   "concept": [
+    "immune-adaptive",
+    "vaccines",
+    "immune-barriers"
+   ],
+   "views": [
+    "Whole",
+    "Lymph node",
+    "Shapes"
+   ],
+   "change": [
+    "How many germs get in",
+    "Have you met it before?",
+    "Which germ",
+    "How well the immune system works"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Let the same germ in and get through it without ever being ill.",
+     "concept": "immune-adaptive",
+     "mistakes": [
+      "never-met",
+      "wrong-germ"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Show that a vaccine is picky: be vaccinated, and still become ill.",
+     "concept": "vaccines",
+     "mistakes": [
+      "not-vaccinated",
+      "wrong-germ"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "A first meeting with a weak immune system: find the day the germs are highest.",
+     "concept": "immune-barriers",
+     "mistakes": [
+      "made-it-strong",
+      "too-early",
+      "too-late"
+     ]
+    }
+   ],
+   "file": "immune/index.html"
+  },
+  {
+   "id": "cycle",
+   "title": "The monthly cycle",
+   "icon": "🌙",
+   "line": "Follow four hormones through 28 days, and see what the pill changes.",
+   "concept": [
+    "reproduction-human",
+    "hormones",
+    "homeostasis"
+   ],
+   "views": [
+    "Ovary",
+    "Lining",
+    "The loop"
+   ],
+   "change": [
+    "Taking the pill",
+    "After the egg leaves"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Stop on the day the egg is let go.",
+     "concept": "reproduction-human",
+     "mistakes": [
+      "too-early",
+      "too-late"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Find a day when the lining is at its thickest.",
+     "concept": "reproduction-human",
+     "mistakes": [
+      "too-early",
+      "too-late"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Make a month with no egg let go at all.",
+     "concept": "hormones",
+     "mistakes": [
+      "no-change"
+     ]
+    }
+   ],
+   "file": "cycle/index.html"
+  }
+ ]
+}

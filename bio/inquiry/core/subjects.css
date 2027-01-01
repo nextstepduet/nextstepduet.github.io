@@ -1,0 +1,22 @@
+/* made by make.py; put data-subject="biology" on a card, page or chip */
+[data-subject="biology"]{--accent:#427050;--accent-soft:#e5f3e9;--accent-line:#cfe3d5;--page:#f5fbf7;--button:#badec5;--on-button:#2f5039}
+[data-theme="dark"] [data-subject="biology"],[data-theme="dark"][data-subject="biology"]{--accent:#a5cab0;--accent-soft:#2e4234;--accent-line:#455f4c;--page:#1e2420;--button:#9fc6ab;--on-button:#26402e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) [data-subject="biology"],:root:not([data-theme="light"])[data-subject="biology"]{--accent:#a5cab0;--accent-soft:#2e4234;--accent-line:#455f4c;--page:#1e2420;--button:#9fc6ab;--on-button:#26402e}}
+[data-subject="chemistry"]{--accent:#6a5492;--accent-soft:#eae4f3;--accent-line:#d6cee3;--page:#f7f5fb;--button:#c7b9df;--on-button:#42345b}
+[data-theme="dark"] [data-subject="chemistry"],[data-theme="dark"][data-subject="chemistry"]{--accent:#b8abcf;--accent-soft:#352e42;--accent-line:#4e455f;--page:#201e24;--button:#ad9ec7;--on-button:#2b223a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) [data-subject="chemistry"],:root:not([data-theme="light"])[data-subject="chemistry"]{--accent:#b8abcf;--accent-soft:#352e42;--accent-line:#4e455f;--page:#201e24;--button:#ad9ec7;--on-button:#2b223a}}
+[data-subject="physics"]{--accent:#3c6786;--accent-soft:#e2edf5;--accent-line:#cadbe7;--page:#f4f8fc;--button:#b4d0e4;--on-button:#29465b}
+[data-theme="dark"] [data-subject="physics"],[data-theme="dark"][data-subject="physics"]{--accent:#a0bfd4;--accent-soft:#2e3a42;--accent-line:#45545f;--page:#1e2224;--button:#98b7cd;--on-button:#1e3443}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) [data-subject="physics"],:root:not([data-theme="light"])[data-subject="physics"]{--accent:#a0bfd4;--accent-soft:#2e3a42;--accent-line:#45545f;--page:#1e2224;--button:#98b7cd;--on-button:#1e3443}}
+[data-subject="math"]{--accent:#93485b;--accent-soft:#f5e3e7;--accent-line:#e6ccd2;--page:#fbf4f6;--button:#e2b6c1;--on-button:#5c2d39}
+[data-theme="dark"] [data-subject="math"],[data-theme="dark"][data-subject="math"]{--accent:#d5aab4;--accent-soft:#422e33;--accent-line:#5f454b;--page:#241e1f;--button:#cd98a5;--on-button:#3e1e26}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) [data-subject="math"],:root:not([data-theme="light"])[data-subject="math"]{--accent:#d5aab4;--accent-soft:#422e33;--accent-line:#5f454b;--page:#241e1f;--button:#cd98a5;--on-button:#3e1e26}}
+[data-subject="english"]{--accent:#825c35;--accent-soft:#f6ece2;--accent-line:#e9d9c9;--page:#fcf8f4;--button:#e7ccb1;--on-button:#5b4025}
+[data-theme="dark"] [data-subject="english"],[data-theme="dark"][data-subject="english"]{--accent:#d6b89a;--accent-soft:#42382e;--accent-line:#5f5245;--page:#24211e;--button:#cdb298;--on-button:#45301c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) [data-subject="english"],:root:not([data-theme="light"])[data-subject="english"]{--accent:#d6b89a;--accent-soft:#42382e;--accent-line:#5f5245;--page:#24211e;--button:#cdb298;--on-button:#45301c}}
+[data-subject="computing"]{--accent:#3e6f6c;--accent-soft:#e4f4f3;--accent-line:#cee3e2;--page:#f5fbfb;--button:#b9dfdd;--on-button:#2e524f}
+[data-theme="dark"] [data-subject="computing"],[data-theme="dark"][data-subject="computing"]{--accent:#a4ccc9;--accent-soft:#2e4241;--accent-line:#455f5d;--page:#1e2424;--button:#9dc8c5;--on-button:#25413f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) [data-subject="computing"],:root:not([data-theme="light"])[data-subject="computing"]{--accent:#a4ccc9;--accent-soft:#2e4241;--accent-line:#455f5d;--page:#1e2424;--button:#9dc8c5;--on-button:#25413f}}
+[data-subject="general"]{--accent:#93485b;--accent-soft:#f5e3e7;--accent-line:#e6ccd2;--page:#fbf4f6;--button:#e2b6c1;--on-button:#5c2d39}
+[data-theme="dark"] [data-subject="general"],[data-theme="dark"][data-subject="general"]{--accent:#d5aab4;--accent-soft:#422e33;--accent-line:#5f454b;--page:#241e1f;--button:#cd98a5;--on-button:#3e1e26}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) [data-subject="general"],:root:not([data-theme="light"])[data-subject="general"]{--accent:#d5aab4;--accent-soft:#422e33;--accent-line:#5f454b;--page:#241e1f;--button:#cd98a5;--on-button:#3e1e26}}

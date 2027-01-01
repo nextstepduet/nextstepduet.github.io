@@ -1,0 +1,1 @@
+VIS.mol("adp",{"n":27,"shapes":1,"note":"ATP pose from 3FGU (ANP) without its last phosphate","pos":"7P9dASf/6/83Aeb+rP9nAU//IgA3AVr/IADGAdb+IwCQAaL+9v8EAsr+CQCnAR3/bADbAef+fwADAiD/xwDxATH/7wD3Aff+5wAdAmb/EgH2AY//EQFOAj//TQFdAmP/IAErAv3+HgFXAsH++wCQArf+CQGoAnn+NgF+Al3+VwF9AiD+TAGtAvL9ggFKAhL+jQEaAkD+bgEaAnv+QwFLAov+","cls":"GxoaGRsaGhoaGBgaGBoYGhgZGBkYGBkZGBkY"})
