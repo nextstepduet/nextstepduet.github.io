@@ -1,0 +1,20 @@
+/* The numbers behind builder/sim.js against published values.  node builder/test.js */
+const S=require('./sim.js'),run=p=>S.run({n:4,shape:'bent',unit:'glucose',...p});
+let bad=0,n=0;const ok=(name,c,got)=>{n++;if(!c){bad++;console.log('FAIL  '+name+'   got '+JSON.stringify(got))}};
+const near=(name,got,want,tol)=>ok(name+' ≈ '+want,Math.abs(got-want)<=tol,got);
+for(let k=1;k<=12;k++)for(const unit of['glucose','amino'])ok(`${k} ${unit}: water out is one less than the units`,run({n:k,unit}).water===k-1);
+near('maltose, 2 glucose, is 342.30 u',run({n:2}).mass,342.30,.05);
+near('glycylglycine is 132.12 u',run({n:2,unit:'amino'}).mass,132.12,.05);
+near('tristearin is 891.48 u',run({unit:'fat',shape:'straight'}).mass,891.48,.05);
+near('triolein is 885.43 u',run({unit:'fat'}).mass,885.43,.05);
+ok('a fat stops at three tails and three waters, however far the slider goes',[4,5,12].every(k=>{const r=run({unit:'fat',n:k});return r.units===4&&r.water===3&&r.left===k-4}));
+near('12 glucose as cellulose: 6.2 nm',run({n:12,shape:'straight'}).length,6.18,.01);
+near('12 glucose as a starch coil: two turns of 0.8 nm',run({n:12}).length,1.6,.01);
+near('3.6 amino acids in a coil rise 0.54 nm',run({unit:'amino',n:3.6}).length,.54,.001);
+ok('straight tails are solid at 20 C, kinked tails liquid',run({unit:'fat',shape:'straight'}).solid&&!run({unit:'fat'}).solid);
+ok('same settings, same answer',JSON.stringify({...run(),talk:0})===JSON.stringify({...run(),talk:0}));
+const f=Object.fromEntries(S.params.map(p=>[p.id,p.start])),g=(k,p)=>{const q={...f,...S.goals[k].set,...p};return S.goals[k].check(S.run(q),q,1)};
+ok('goal 1: only 8 units left is right; each slip has its own name',g(0,{n:8})===true&&g(0,{})==='no-cut'&&g(0,{n:4})==='units-for-waters'&&g(0,{n:10})==='too-few'&&g(0,{n:7})==='too-many'&&[...Array(12)].filter((_,i)=>g(0,{n:i+1})===true).length===1);
+ok('goal 2: the same glucose, straight',g(1,{shape:'straight'})===true&&g(1,{})==='still-coiled'&&g(1,{unit:'amino',shape:'straight'})==='changed-unit'&&g(1,{unit:'fat'})==='changed-unit');
+ok('goal 3: three kinked tails, no more',g(2,{n:4,shape:'bent'})===true&&g(2,{n:4})==='straight-tails'&&g(2,{n:3,shape:'bent'})==='not-full'&&g(2,{n:6,shape:'bent'})==='kept-adding'&&g(2,{})==='not-full');
+if(bad)console.log(`${n-bad} of ${n} checks passed`);process.exit(bad?1:0);

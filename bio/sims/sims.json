@@ -616,6 +616,882 @@
     }
    ],
    "file": "cycle/index.html"
+  },
+  {
+   "id": "gel",
+   "title": "DNA on a gel: sorting by length",
+   "icon": "🧬",
+   "line": "Copy DNA, cut it, run it through a gel. Read what the bands say.",
+   "concept": [
+    "biotech-tools",
+    "gene-editing"
+   ],
+   "views": [
+    "Gel",
+    "Inside the gel",
+    "Copy and cut"
+   ],
+   "change": [
+    "Gel strength",
+    "Cutting enzyme",
+    "PCR cycles",
+    "Voltage"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Reef bass DNA was cut into pieces 420 and 480 long. They show as one band. Pull them apart into two.",
+     "concept": "biotech-tools",
+     "mistakes": [
+      "gel-too-loose",
+      "wrong-way",
+      "too-tight",
+      "stopped-early"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "The fillet band is a blur. Get it sharp, with room between the ladder bands beside it, so its length can be read.",
+     "concept": "biotech-tools",
+     "mistakes": [
+      "blurred",
+      "bunched",
+      "ran-off"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "A fillet is sold as reef bass. Set up a test that shows which fish it really is.",
+     "concept": "biotech-tools",
+     "mistakes": [
+      "too-faint",
+      "not-cut",
+      "same-cut"
+     ]
+    }
+   ],
+   "file": "gel/index.html"
+  },
+  {
+   "id": "selection",
+   "title": "Natural selection: who leaves young?",
+   "icon": "🪲",
+   "line": "Change the ground under a crowd of beetles. Watch their shades shift over 30 generations.",
+   "concept": [
+    "natural-selection",
+    "selection-patterns",
+    "resistance"
+   ],
+   "views": [
+    "Field",
+    "Shades",
+    "Families"
+   ],
+   "change": [
+    "The ground",
+    "How hard birds hunt",
+    "Share of shade that is inherited",
+    "New mutations"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Get the average newborn darker than 70 by generation 30.",
+     "concept": "natural-selection",
+     "mistakes": [
+      "wrong-way",
+      "no-hunting",
+      "too-slow",
+      "no-push"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Split the survivors into two groups: pale ones and dark ones, with few in between.",
+     "concept": "selection-patterns",
+     "mistakes": [
+      "squeezed",
+      "one-way",
+      "tipped",
+      "too-weak"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Birds hunt hard on dark rock. Make the newborns stay near shade 50 anyway, for all 30 generations.",
+     "concept": "natural-selection",
+     "mistakes": [
+      "still-inherited",
+      "a-little",
+      "new-differences"
+     ]
+    }
+   ],
+   "file": "selection/index.html"
+  },
+  {
+   "id": "drift",
+   "title": "Drift: evolution by luck",
+   "icon": "🎲",
+   "line": "Six ponds start the same. Change their size and watch chance pull them apart.",
+   "concept": [
+    "drift-gene-flow",
+    "hardy-weinberg"
+   ],
+   "views": [
+    "Six ponds",
+    "Genotypes",
+    "The draw"
+   ],
+   "change": [
+    "Population size",
+    "Run number (same number, same luck)",
+    "Allele A at the start",
+    "What else acts"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Neither allele helps survival. Keep both alleles in all six ponds for 100 generations.",
+     "concept": "drift-gene-flow",
+     "mistakes": [
+      "too-small",
+      "reran-only",
+      "went-smaller"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "This pond has no chance effects. Make 16% of the animals aa.",
+     "concept": "hardy-weinberg",
+     "mistakes": [
+      "q2-as-p",
+      "q2-as-q",
+      "set-q-not-p",
+      "off"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "A is dominant and starts at 50%. Make it climb above 90% in these big ponds.",
+     "concept": "hardy-weinberg",
+     "mistakes": [
+      "waited",
+      "moved-start",
+      "no-direction"
+     ]
+    }
+   ],
+   "file": "drift/index.html"
+  },
+  {
+   "id": "tree",
+   "title": "Build the family tree",
+   "icon": "🌳",
+   "line": "Join six animals into a tree. The fewer changes it needs, the better. Watch out for the dolphin.",
+   "concept": [
+    "cladograms",
+    "classification"
+   ],
+   "views": [
+    "Tree",
+    "Groups",
+    "Letters"
+   ],
+   "change": [
+    "Pick one. Then tap a dot, or press ← →",
+    "Clues in the table",
+    "DNA column",
+    "Flip through all 105 possible trees"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Build the tree that needs the fewest changes.",
+     "concept": "cladograms",
+     "mistakes": [
+      "by-looks",
+      "milk-twice",
+      "order-wrong"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Now only the outside look counts. Get the tree down to 3 changes.",
+     "concept": "cladograms",
+     "mistakes": [
+      "kept-family",
+      "land-split"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Same looks, plus seven DNA letters. Find the shortest tree now.",
+     "concept": "classification",
+     "mistakes": [
+      "trust-looks",
+      "wrong-partner",
+      "rest-wrong"
+     ]
+    }
+   ],
+   "file": "tree/index.html"
+  },
+  {
+   "id": "population",
+   "title": "Populations: grow, level off, swing",
+   "icon": "🐇",
+   "line": "Grow rabbits with and without limits, add foxes, then count a pond by marking fish.",
+   "concept": [
+    "population-growth",
+    "community"
+   ],
+   "views": [
+    "Island",
+    "Count a pond"
+   ],
+   "change": [
+    "Births per 100 each year",
+    "Deaths per 100 each year",
+    "What holds them back",
+    "Fish in each net"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Nothing holds these rabbits back, and 40 are born per 100 each year. Make the number stay the same.",
+     "concept": "population-growth",
+     "mistakes": [
+      "still-more-born",
+      "more-die"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Foxes have arrived. Stop on a year when the foxes are at a peak.",
+     "concept": "community",
+     "mistakes": [
+      "at-the-prey-peak",
+      "foxes-still-rising",
+      "foxes-already-falling"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Pick a net that gets at least 24 of the 30 counts into the shaded band. Keep it to 150 fish or fewer.",
+     "concept": "population-growth",
+     "mistakes": [
+      "no-marks-came-back",
+      "few-marks-came-back",
+      "more-work-than-needed"
+     ]
+    }
+   ],
+   "file": "population/index.html"
+  },
+  {
+   "id": "people",
+   "title": "People: the shape of a population",
+   "icon": "👪",
+   "line": "Change births, lifespans and moves. Watch a country's age pyramid for 50 years.",
+   "concept": [
+    "human-population",
+    "population-growth"
+   ],
+   "views": [
+    "Pyramid",
+    "100 people",
+    "In and out"
+   ],
+   "change": [
+    "Children per woman, from now on",
+    "Kind of country today",
+    "Extra years of life by year 50",
+    "People moving in, each year"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "This young country is at 2.1 and still grows. Make it end the 50 years about the size it is today: 95 to 105 people.",
+     "concept": "human-population",
+     "mistakes": [
+      "replacement-means-stop",
+      "more-births",
+      "too-many",
+      "too-few"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Births just fell to 1.5 per woman here. Find the year when 100 workers support the fewest young and old.",
+     "concept": "human-population",
+     "mistakes": [
+      "too-early",
+      "too-late"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Births stay at 1.3 here. Using only people moving in, end the 50 years about the size of today: 95 to 105 people.",
+     "concept": "human-population",
+     "mistakes": [
+      "moving-away",
+      "too-few",
+      "too-many"
+     ]
+    }
+   ],
+   "file": "people/index.html"
+  },
+  {
+   "id": "buffer",
+   "title": "Buffers: holding the pH steady",
+   "icon": "🧪",
+   "line": "Drip acid into water and into blood. See what catches it, and where that stops.",
+   "concept": [
+    "ph-buffers",
+    "water"
+   ],
+   "views": [
+    "Side by side",
+    "Buffer pair",
+    "Lungs"
+   ],
+   "change": [
+    "Acid added to each litre",
+    "Breathing",
+    "Bicarbonate in the blood at the start"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Make the water 10,000 times more acidic than pure water.",
+     "concept": "ph-buffers",
+     "mistakes": [
+      "too-little",
+      "too-much",
+      "scale-as-amount"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Keep adding acid to the blood. Find the point where the buffer is used up.",
+     "concept": "ph-buffers",
+     "mistakes": [
+      "still-normal",
+      "still-catching",
+      "past-it"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Acid has pushed this blood down to pH 7.22. Use breathing alone to bring it back to normal.",
+     "concept": "ph-buffers",
+     "mistakes": [
+      "slower",
+      "too-little",
+      "too-much"
+     ]
+    }
+   ],
+   "file": "buffer/index.html"
+  },
+  {
+   "id": "builder",
+   "title": "Build a big molecule",
+   "icon": "🧱",
+   "line": "Join small units, count the water that leaves, and change the shape of the chain.",
+   "concept": [
+    "monomers-polymers",
+    "carbohydrates",
+    "lipids",
+    "proteins"
+   ],
+   "views": [
+    "Build",
+    "Shape",
+    "Lots of them"
+   ],
+   "change": [
+    "Units",
+    "Shape of the chain",
+    "Building block"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "This chain of 12 amino acids is built. Cut it back until the cutting has used exactly 4 waters.",
+     "concept": "monomers-polymers",
+     "mistakes": [
+      "no-cut",
+      "units-for-waters",
+      "too-few",
+      "too-many"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "This is starch, a food store. Turn it into cellulose, the stuff of plant walls.",
+     "concept": "carbohydrates",
+     "mistakes": [
+      "changed-unit",
+      "still-coiled"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Build one whole fat that is liquid at 20 °C, like olive oil.",
+     "concept": "lipids",
+     "mistakes": [
+      "not-full",
+      "kept-adding",
+      "straight-tails"
+     ]
+    }
+   ],
+   "file": "builder/index.html"
+  },
+  {
+   "id": "respiration",
+   "title": "Cell respiration: where the ATP comes from",
+   "icon": "🔥",
+   "line": "Give a cell one glucose. Take away oxygen, open a leak or block a step, and count the ATP.",
+   "concept": [
+    "respiration",
+    "glycolysis-krebs",
+    "etc-chemiosmosis",
+    "fermentation"
+   ],
+   "views": [
+    "Cell",
+    "Membrane",
+    "Count"
+   ],
+   "change": [
+    "Oxygen on hand",
+    "Leak in the membrane",
+    "Block one step",
+    "Kind of cell"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Give just enough oxygen to burn one of the two pyruvates. Let the other one become lactate.",
+     "concept": "fermentation",
+     "mistakes": [
+      "no-oxygen",
+      "too-little-oxygen",
+      "too-much-oxygen"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Leave all the oxygen there. Still make the cell live on glycolysis alone, with the gradient at 0 mV.",
+     "concept": "glycolysis-krebs",
+     "mistakes": [
+      "took-oxygen-away",
+      "nothing-blocked",
+      "gradient-still-full"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "The ATP synthase is blocked and the pumps have stalled. Leave the block on, and get the chain back to normal speed, ×1.",
+     "concept": "etc-chemiosmosis",
+     "mistakes": [
+      "removed-block",
+      "blocked-chain",
+      "no-way-back",
+      "too-slow",
+      "too-fast"
+     ]
+    }
+   ],
+   "file": "respiration/index.html"
+  },
+  {
+   "id": "photosynthesis",
+   "title": "Photosynthesis: what holds it back?",
+   "icon": "🌿",
+   "line": "Change the light, its colour, CO₂ and heat. Switch the lamp off and see what stops first.",
+   "concept": [
+    "photosynthesis",
+    "light-reactions",
+    "calvin-cycle",
+    "c4-cam"
+   ],
+   "views": [
+    "Plant",
+    "Chloroplast",
+    "Three plants"
+   ],
+   "change": [
+    "Light",
+    "CO₂ in the air",
+    "Temperature",
+    "Colour of the light"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "This leaf sits in bright light but makes little sugar. Get sugar making to 15 or more.",
+     "concept": "photosynthesis",
+     "mistakes": [
+      "no-change",
+      "more-light",
+      "less-light",
+      "less-co2",
+      "too-little",
+      "too-dim"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Switch the lamp off. Stop the clock at a moment when sugar is still being made in the dark.",
+     "concept": "calvin-cycle",
+     "mistakes": [
+      "light-on",
+      "too-late"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Maize (C4) is ahead. Find air or weather where wheat (C3) makes more sugar than maize.",
+     "concept": "c4-cam",
+     "mistakes": [
+      "no-change",
+      "hotter",
+      "less-co2",
+      "not-enough"
+     ]
+    }
+   ],
+   "file": "photosynthesis/index.html"
+  },
+  {
+   "id": "switch",
+   "title": "Gene switches: on only when needed",
+   "icon": "🎚️",
+   "line": "Feed a bacterium lactose, glucose or tryptophan. Break a part and see if its genes still switch.",
+   "concept": [
+    "gene-regulation"
+   ],
+   "views": [
+    "Cell",
+    "lac switch",
+    "trp switch"
+   ],
+   "change": [
+    "Lactose",
+    "Glucose",
+    "Tryptophan",
+    "Broken part"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Get the lactose genes above 80% of full speed.",
+     "concept": "gene-regulation",
+     "mistakes": [
+      "repressor-on",
+      "glucose-left",
+      "too-little"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Switch the lactose genes on (above 80%) and the tryptophan genes off (below 5%).",
+     "concept": "gene-regulation",
+     "mistakes": [
+      "same-rule",
+      "trp-still-on",
+      "lac-still-off",
+      "too-little"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "There is no lactose. Break one part so the lactose genes run at full speed anyway.",
+     "concept": "gene-regulation",
+     "mistakes": [
+      "no-change",
+      "broke-promoter",
+      "stuck-repressor"
+     ]
+    }
+   ],
+   "file": "switch/index.html"
+  },
+  {
+   "id": "heat",
+   "title": "Staying warm, staying cool",
+   "icon": "🌡️",
+   "line": "Put a person, a lizard or a fish in cold or heat. See who holds steady, and how.",
+   "concept": [
+    "thermoregulation",
+    "homeostasis"
+   ],
+   "views": [
+    "Body",
+    "Skin",
+    "The loop"
+   ],
+   "change": [
+    "Outside temperature",
+    "Who",
+    "Exercise",
+    "Air"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "This runner is soaked in sweat and the core keeps climbing. Keep the run going. Change the air so the core stays under 39 °C.",
+     "concept": "thermoregulation",
+     "mistakes": [
+      "no-change",
+      "slowed-down",
+      "wind-only"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Make this person shiver hard: 60 W or more of extra heat. Then read the core.",
+     "concept": "homeostasis",
+     "mistakes": [
+      "warmer",
+      "vessels-only",
+      "mild-shiver"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "This lizard is stuck near 12 °C and barely moves. Get its body into the range it likes, 33 to 37 °C.",
+     "concept": "thermoregulation",
+     "mistakes": [
+      "muscle-heat",
+      "still-cold",
+      "too-hot"
+     ]
+    }
+   ],
+   "file": "heat/index.html"
+  },
+  {
+   "id": "reflex",
+   "title": "Reflex: quicker than thinking",
+   "icon": "☕",
+   "line": "Touch a hot mug. Follow the signal, block one place and see what is lost.",
+   "concept": [
+    "nervous-system-map",
+    "neuron-signal"
+   ],
+   "views": [
+    "Body",
+    "Cord",
+    "Automatic"
+   ],
+   "change": [
+    "Block the signal at",
+    "Sensory fibre speed",
+    "Sympathetic firing",
+    "Parasympathetic firing"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Make the hand pull back while the brain never gets the news.",
+     "concept": "nervous-system-map",
+     "mistakes": [
+      "nothing-blocked",
+      "shared-start",
+      "wrong-branch",
+      "way-out"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Get the reflex to move the hand in under 85 ms.",
+     "concept": "neuron-signal",
+     "mistakes": [
+      "no-change",
+      "slower",
+      "not-enough"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "You ran for the bus. Now you sit down to eat. Get the heart below 70 and the gut above 70% busy.",
+     "concept": "nervous-system-map",
+     "mistakes": [
+      "still-alert",
+      "brake-missing",
+      "both-on",
+      "nearly"
+     ]
+    }
+   ],
+   "file": "reflex/index.html"
+  },
+  {
+   "id": "eye",
+   "title": "Eye and ear: focus and pitch",
+   "icon": "👁️",
+   "line": "Shape the lens, pick glasses, then send a sound along the cochlea.",
+   "concept": [
+    "senses"
+   ],
+   "views": [
+    "Eye",
+    "You see",
+    "Ear"
+   ],
+   "change": [
+    "Lens",
+    "Eye and what it looks at",
+    "Glasses",
+    "Ear: loudness"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "The phone is blurry. Use the lens to put the focus on the retina.",
+     "concept": "senses",
+     "mistakes": [
+      "too-flat",
+      "too-round"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "This eyeball is 1 mm too long, so the far hill is blurry. Find the glasses that fix it.",
+     "concept": "senses",
+     "mistakes": [
+      "no-glasses",
+      "wrong-kind",
+      "too-weak",
+      "too-strong"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Get hair cells working at the tip of the cochlea, 30 mm or more from the base. Keep it safe for 8 hours.",
+     "concept": "senses",
+     "mistakes": [
+      "wrong-pitch",
+      "louder-not-further",
+      "too-quiet",
+      "too-loud"
+     ]
+    }
+   ],
+   "file": "eye/index.html"
+  },
+  {
+   "id": "dating",
+   "title": "Rock layers and fossil ages",
+   "icon": "🪨",
+   "line": "Sample a cliff layer by layer. Find out how old a fossil is, and which clock can tell you.",
+   "concept": [
+    "history-of-life",
+    "evidence-evolution"
+   ],
+   "views": [
+    "Cliff",
+    "Atoms",
+    "Clocks"
+   ],
+   "change": [
+    "Take a sample from",
+    "Clock to read",
+    "Which cliff",
+    "Count number (same number, same luck)"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Get a clear date for the upper ash bed.",
+     "concept": "history-of-life",
+     "mistakes": [
+      "carbon-too-fast",
+      "dated-the-grains",
+      "other-layer"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Take the sample that shows the oldest this fossil could be.",
+     "concept": "evidence-evolution",
+     "mistakes": [
+      "younger-side",
+      "dated-the-grains",
+      "carbon-too-fast"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "Cliff 2 was bent by mountain building. Again, take the sample that shows the oldest the fossil could be.",
+     "concept": "evidence-evolution",
+     "mistakes": [
+      "trusted-position",
+      "dated-the-grains",
+      "carbon-too-fast"
+     ]
+    }
+   ],
+   "file": "dating/index.html"
+  },
+  {
+   "id": "meiosis",
+   "title": "Meiosis: one cell, four gametes",
+   "icon": "🃏",
+   "line": "Cross two strands, turn a pair round, and see which gametes one cell makes.",
+   "concept": [
+    "meiosis",
+    "variation"
+   ],
+   "views": [
+    "Cell",
+    "Crossing",
+    "100 cells"
+   ],
+   "change": [
+    "Crossing point",
+    "Short pair lines up with",
+    "A pair fails to part",
+    "Run number for the 100 cells (same number, same luck)"
+   ],
+   "goals": [
+    {
+     "goal": 1,
+     "text": "Make a gamete that carries A together with b.",
+     "concept": "meiosis",
+     "mistakes": [
+      "no-swap",
+      "shuffled-whole",
+      "swap-past-genes"
+     ]
+    },
+    {
+     "goal": 2,
+     "text": "Make a gamete with A, B and d.",
+     "concept": "variation",
+     "mistakes": [
+      "no-change",
+      "crossed"
+     ]
+    },
+    {
+     "goal": 3,
+     "text": "One gamete ends up with two short chromosomes that are exact copies. Stop at the step where that goes wrong.",
+     "concept": "meiosis",
+     "mistakes": [
+      "too-late",
+      "first-division",
+      "too-early"
+     ]
+    }
+   ],
+   "file": "meiosis/index.html"
   }
  ]
 }
