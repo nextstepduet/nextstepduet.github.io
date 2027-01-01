@@ -2,7 +2,7 @@
 (()=>{const h=(t,a={},...k)=>{const f={},b={};for(const n in a)(typeof a[n]==='function'?f:b)[n]=a[n];return Object.assign(SITE.node(t,b,...k.flat(9)),f)},$=s=>document.querySelector(s),M=$('#main'),PG=window.PROGRESS||null,LIST=window.BESIDE_LIST||[];
 $('#site').replaceWith(SITE.bar('beside','Beside the book',SITE.duet()));
 const B=(t,f,c='bs-b')=>h('button',{type:'button',class:c,onclick:f},t),em=x=>h('i',{'aria-hidden':'true'},x),pg=n=>h('span',{class:'pg'},'📖 page '+n),src=u=>!u?'':h('a',{href:u,target:'_blank',rel:'noopener noreferrer'},'Read more at '+new URL(u).host.replace(/^www\./,'')+' ↗');
-const mix=(a,s)=>{let n=[...s].reduce((x,c)=>x*31+c.charCodeAt(0)>>>0,7);const r=[...a];for(let i=r.length-1;i>0;i--){n=(n*1103515245+12345)>>>0;const j=n%(i+1);[r[i],r[j]]=[r[j],r[i]]}return r};
+const mix=(a,s)=>{let n=[...String(s)].reduce((x,c)=>Math.imul(x^c.charCodeAt(0),16777619),2166136261);const r=[...a];for(let i=r.length-1;i>0;i--){n=Math.imul(n^n>>>15,2246822519)+i|0;const j=Math.floor(((n^n>>>13)>>>0)/4294967296*(i+1));[r[i],r[j]]=[r[j],r[i]]}return r};
 const keep=(q,c,given,ok)=>{if(!PG||q.kind==='short')return;let b;if(q.kind==='mcq')b={q:q.question,o:q.choices,a:q.choices.indexOf(q.answer),h:q.hints?.[0]||'',w:q.why||''};
  else{const u=x=>String(+(+x).toPrecision(4))+(q.unit?' '+q.unit:''),a=+q.answer,o=[a];for(const x of[parseFloat(given),a*2,a/2,a+1,a+2])if(Number.isFinite(x)&&o.length<3&&!o.some(y=>u(y)===u(x)))o.push(x);b={q:q.question,o:o.map(u),a:0,h:q.hints?.[0]||'',w:q.why||''}}
  if(!ok||PG.has(b))PG.answer({topic:'b-'+c.id,name:c.n,q:b,c:ok?b.o[b.a]:q.kind==='number'&&Number.isFinite(parseFloat(given))?b.o[1]:String(given||''),ok})};
